@@ -22,42 +22,35 @@ There are five tasks included, all related to cooking the recipe.
 
 The first task is to define the expected bake time in minutes as a constant. 
 Define the EXPECTED_BAKE_TIME constant the represents how many minutes the lasagna should bake in the oven. According to the cookbook, the Lasagna should be in the oven for 40 minutes.
-So here, we define our constant: 
+So here, we set the given fixed value in SCREAMING_SNAKE_CASE.
+
+Screaming Snake Case is the programming naming convention where words are written in all uppercase letters and are separated by underscores. 
+This is used to make fixed or global values stand out in code. 
 
 ```ruby
-
 EXPECTED_BAKE_TIME = 40
-
 ```
 
 When I first ran the test, I made the mistake of definining "EXPECTED_BAKING_TIME" instead of "EXPECTED_BAKE_TIME" 
 Pay attention to spelling and if the instructions call for a different variable. 
 
 ---
-We then complete the bake_time_remaining function
 
+Task 2 is to calculate the remaining bake time in minutes. 
+The task is to complete bake_time_remaining() function that takes the actual minutes the lasagna has been in the oven as an argument and we have to return how many minutes the lasagna still needs to bake based on the EXPECTED_BAKE_TIME constant. 
+This function takes how many minutes the lasagna is already in the oven or baked and subtracts the elapsed_bake_time to show how much oven time is left.
 
 ```ruby
 def bake_time_remaining(elapsed_bake_time):
     return EXPECTED_BAKE_TIME - elapsed_bake_time
 ```
-
-Task 2 is to calculate the remaining bake time in minutes. 
-The task is to complete bake_time_remaining() function that takes the actual minutes the lasagna has been in the oven as an argument and we have to return how many minutes the lasagna still needs to bake based on the EXPECTED_BAKE_TIME constant. 
+Task 3: Calculate preparation time in minutes.
+Here, we need to define the preparation_time_in_minutes() function. This takes the number of layers we want to add to our lasagna as an argument and should return how many minutes it would take or you would spend making them. 
+This function takes the number of layers and returns the total prep time so we multiply the number of layers by per-layer prep time of 2 minutes. 
 
 ```ruby
 def preparation_time_in_minutes(number_of_layers):
     return number_of_layers * 2 
-```
-
-Task 3: Calculate preparation time in minutes.
-Here, we need to define the preparation_time_in_minutes() function. This takes the number_of_layers we want to add to our lasagna as an argument and should return how many minutes it would take or you would spend making them. 
-Each layer takes 2 minutes to prepare.
-
-```ruby
-def elapsed_time_in_minutes(number_of_layers, elapsed_bake_time):
-    return preparation_time_in_minutes(number_of_layers) + elapsed_bake_time
-
 ```
 Task 4: Calculate the elapsed time (prepping + baking) in minutes
 The next step is to define the elapsed_time_in_minutes() function that takes two parameters as arguments:
@@ -65,11 +58,11 @@ The next step is to define the elapsed_time_in_minutes() function that takes two
 1. number_of_layers - this is the number of layers added to the lasagna
 2. elapsed_bake_time - this is the number of minutes the lasagna has spent baking in the oven already.
 
-This function should return the total minutes you have in the kitchen cooking. This is the preparation time layering, plus the time the lasagna has spent baking in the oven. 
+This combines the total prep time in minutes and oven time so we add the preparation_time_in_minutes(number_of_layers) plus the elapsed_bake_time to return the total time spent cooking so far. 
 
 ```ruby
 def elapsed_time_in_minutes(number_of_layers, elapsed_bake_time):
-return elapsed_bake_time
+    return preparation_time_in_minutes(number_of_layers) + elapsed_bake_time
 ```
 
 Lastly, task 5 is to update the recipe with notes.
