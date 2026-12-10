@@ -88,13 +88,9 @@ This function should return the maximum value of the new currency after calculat
 
 The goal is to calculate the maximum whole bill value after accounting for the spread or the exchange fee. 
 
-The first thing is to convert the starting budget into the foreign currency using the actual exchange rate that we just defined. 
-Then, we take that converted total and divide it by the denomination.
-Finally, the get_value_of_bills function will multiply the denomination by the number of whole bills to find the combined value. 
-
 ```ruby
 def exchangeable_value(budget, exchange_rate, spread, denomination):
-     actual_exchange_rate = exchange_rate + (exchange_rate * (spread) / 100)
+    actual_exchange_rate = exchange_rate + (exchange_rate * (spread) / 100)
     total_foreign_currency = exchange_money(budget, actual_exchange_rate)
 
     new_currency = int(total_foreign_currency / denomination)
