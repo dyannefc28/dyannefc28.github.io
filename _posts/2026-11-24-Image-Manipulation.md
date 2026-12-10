@@ -45,6 +45,6 @@ plt.show()
 io.imsave("camaro_cropped.jpg", cropped)
 ```
 
-
+![alt text](/img/posts/camaro_cropped.jpg")
 
 
