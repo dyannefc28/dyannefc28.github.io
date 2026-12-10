@@ -47,4 +47,6 @@ io.imsave("camaro_cropped.jpg", cropped)
 
 ![alt text](/img/posts/camaro_cropped.jpg "Camaro")
 
+Versus the original Camaro image:
 
+![alt text](/img/posts/camaro.jpg " Original Camaro")
