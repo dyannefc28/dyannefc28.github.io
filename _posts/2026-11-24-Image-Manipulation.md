@@ -91,6 +91,7 @@ plt.show()
 
 io.imsave("camaro_red.jpg", red)
 ```
+![alt text](/img/posts/camaro_red.jpg "Camaro Red")
 
 Now, let's change it to green
 
@@ -102,6 +103,7 @@ plt.show()
 
 io.imsave("camaro_green.jpg", green)
 ```
+![alt text](/img/posts/camaro_green.jpg "Camaro Green")
 
 And blue:
 
@@ -113,6 +115,7 @@ plt.show()
 
 io.imsave("camaro_blue.jpg", blue)
 ```
+![alt text](/img/posts/camaro_blue.jpg "Camaro Blue")
 
 And finally, we can also do a stacked version of red, green, and blue
 
@@ -123,5 +126,6 @@ plt.show()
 
 io.imsave("camaro_camaro_rainbow.jpg", camaro_rainbow)
 ```
+![alt text](/img/posts/camaro_camaro_rainbow.jpg "Camaro Rainbow")
 
 This was a fun exercise using NumPy for image manipulation. 
