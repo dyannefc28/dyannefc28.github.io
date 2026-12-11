@@ -64,10 +64,64 @@ plt.show()
 
 io.imsave("camaro_cropped.jpg", cropped)
 ```
-
 ![alt text](/img/posts/camaro_cropped.jpg "Camaro")
 
+Now, let's try to flip this image vertically
 
+```ruby
+vertical_flip = camaro[::-1,:,:]
+plt.imshow(vertical_flip)
+plt.show()
 
+io.imsave("camaro_vertical_flip.jpg", vertical_flip)
+```
 
+![alt text](/img/posts/camaro_vertical_flip.jpg "Camaro Vertical")
 
+Flipping this image horizontally will basically revert to the original image.
+Now, we can also make changes to the color channels. 
+
+Let's try red first: 
+
+```ruby
+red = np.zeros(camaro.shape, dtype = "uint8")
+red[:,:, 0] = camaro [:,:,0]
+plt.imshow(red)
+plt.show()
+
+io.imsave("camaro_red.jpg", red)
+```
+
+Now, let's change it to green
+
+```ruby
+green = np.zeros(camaro.shape, dtype = "uint8")
+green[:,:, 1] = camaro [:,:,1]
+plt.imshow(green)
+plt.show()
+
+io.imsave("camaro_green.jpg", green)
+```
+
+And blue:
+
+```ruby
+blue = np.zeros(camaro.shape, dtype = "uint8")
+blue[:,:, 2] = camaro [:,:,2]
+plt.imshow(blue)
+plt.show()
+
+io.imsave("camaro_blue.jpg", blue)
+```
+
+And finally, we can also do a stacked version of red, green, and blue
+
+```ruby
+camaro_rainbow = np.vstack((red,green,blue))
+plt.imshow(camaro_rainbow)
+plt.show()
+
+io.imsave("camaro_camaro_rainbow.jpg", camaro_rainbow)
+```
+
+This was a fun exercise using NumPy for image manipulation. 
